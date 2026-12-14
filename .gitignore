@@ -1,0 +1,21 @@
+# Python & Jupyter caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+
+# Secrets and local configuration (never commit API keys)
+.env
+.env.*
+*.key
+*.pem
+.streamlit/secrets.toml
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
