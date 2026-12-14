@@ -1,8 +1,6 @@
 # Encrypted Traffic Classification with SHAP, Tree-Path Attribution, and Confidence-Gated LLM Policy Triage
 
-**Course:** SENG 5070 – Applied Machine Learning  
 **Author:** Hunny Mane  
-**Date:** December 14, 2026
 
 ## Overview
 This project investigates encrypted network traffic categorization on **CIC-Darknet2020** (`Darknet.CSV`) using flow-level transport metadata without payload decryption. Beyond baseline classification (`Random Forest`), the repository addresses five critical methodological evaluations:
